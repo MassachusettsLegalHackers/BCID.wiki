@@ -44,6 +44,8 @@ From Toronto Legal Hackers' Matthew Rappard:
 
 > GodAddress which is button 2, is required for Get Lawyer which is button 4.
 
-The video of our initial hacknight can be found at:
+## Media from Marc 28 Legal Hack Night:
 
-* https://www.youtube.com/watch?v=TeIo8LEc2zA
+* The video of our initial hacknight can be found at: https://www.youtube.com/watch?v=TeIo8LEc2zA
+
+* Photos of the team and whiteboard can be found at: https://github.com/MassachusettsLegalHackers/BCID/tree/master/Media/2017-March27-LegalHackNight
