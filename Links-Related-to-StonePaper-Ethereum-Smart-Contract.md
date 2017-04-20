@@ -4,6 +4,8 @@
 
 * [StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
 
+* [Try it on Contract Hound](http://stonepapergaestorage.appspot.com/GrabClauseHound)
+
 ## Relevant Links:
 
 * [MetaMask](https://metamask.io)
