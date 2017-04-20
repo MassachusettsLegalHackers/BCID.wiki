@@ -1,7 +1,11 @@
+## StonePaper Explainer
 
+* First, look at this excellent explainer file by StonePaper developer Matthew Rappard:  https://github.com/MassachusettsLegalHackers/BCID/blob/master/StonePaperExplainer.md   
+
+* [StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
 
 ## Relevant Links:
-* [StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
+
 * [MetaMask](https://metamask.io)
 * [MetaMask](https://metamask.io/terms.html)
 * [ERC: Token standard · Issue #20 · ethereum/EIPs](https://github.com/ethereum/EIPs/issues/20)
