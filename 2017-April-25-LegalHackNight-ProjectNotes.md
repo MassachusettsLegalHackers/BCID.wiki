@@ -1,6 +1,6 @@
 # Placeholder for Legal Hack Night Project Notes
-* Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160/
-* Project Page: 
+* Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160
+* Project Page: http://coreid.me 
 
 
 # Background Information
