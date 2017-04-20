@@ -1,5 +1,4 @@
-# Placeholder for Legal Hack Night Project Notes
-* Ethereum Smart Contract from Toronto Legal Hackers: 
+# Placeholder for Legal Hack Night Project Notes 
 * Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160
 * Project Page: http://coreid.me 
 
