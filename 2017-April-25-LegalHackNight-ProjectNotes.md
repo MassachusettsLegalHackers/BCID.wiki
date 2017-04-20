@@ -1,11 +1,12 @@
 # Placeholder for Legal Hack Night Project Notes
+* Ethereum Smart Contract from Toronto Legal Hackers: 
 * Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160
 * Project Page: http://coreid.me 
 
 
 # Background Information
 
-* The following is content from the Meetup Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160 (Copied April 19, 2017)
+> The following is content from the Meetup Event Page: https://www.meetup.com/Massachusetts-Legal-Hackers/events/239091160 (Copied April 19, 2017)
 
 This is the third of five Legal Hack Nights dedicated to building out a reference implementation blockchain-backed individual identity digital signature application as an integrated business, legal and technical working prototype to better understand, evaluate and advance beneficial use of individual identity innovation.
 
@@ -21,5 +22,18 @@ UPDATE - The third hack night of our individual identity prototype series is sha
 
 In the use case, the Fiduciary Agent will presumably be a US federally chartered, regulated and insured credit union providing services to and acting on behalf of an Individual Principal who is a Member of the Credit Union.  The Ethereum Stone Paper initial code base assumes the fiduciary is a hybrid between a Notary and a Licensed Attorney providing services to and acting on behalf of the Individual Principal who is a Client of their law practice.  For technical purposes, we aim to customize the technology to allow for a range of Fiduciary Agent and Individual Principal pair-wise relationships, while continuing to support, reflect and assume the full customary set of fiduciary duties exist as a legal foundation of the integrated business, legal and technical dimensions of our working prototype.  
 
-Thanks and Attributions: We are grateful for the generosity of Code for Boston (a Code for America chapter) for hosting our group as part of their regular Tuesday Civic Hack Night.  For more information on the Boston Brigade of Code for America, see: http://www.codeforboston.org  This Massachusetts Legal Hackers rapid prototype initiative also uses, extends and contributes to the law.MIT.edu computational law research project "CoreID.me" about which more can be learned at: https://law.mit.edu/blog/core-identity-blockchain-project and http://CoreID.me 
+# Relevant Links
+
+* To learn more about and try hacking with the StonePaper Ethereum smart contract legal signature app we are working with for this rapid prototype project, first, look at this excellent explainer file by StonePaper developer Matthew Rappard:  https://github.com/MassachusettsLegalHackers/BCID/blob/master/StonePaperExplainer.md   
+
+* [Also check out the StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
+
+* [Then try "Contract Hound"](http://stonepapergaestorage.appspot.com/GrabClauseHound)
+
+
+
+
+# Thanks and Attributions
+
+We are grateful for the generosity of Code for Boston (a Code for America chapter) for hosting our group as part of their regular Tuesday Civic Hack Night.  For more information on the Boston Brigade of Code for America, see: http://www.codeforboston.org  This Massachusetts Legal Hackers rapid prototype initiative also uses, extends and contributes to the law.MIT.edu computational law research project "CoreID.me" about which more can be learned at: https://law.mit.edu/blog/core-identity-blockchain-project and http://CoreID.me 
 
