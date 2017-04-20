@@ -2,7 +2,7 @@
 
 ## Relevant Links:
 * [StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
-* [MetaMask](https://metamask.io]
+* [MetaMask](https://metamask.io)
 * [MetaMask](https://metamask.io/terms.html)
 * [ERC: Token standard · Issue #20 · ethereum/EIPs](https://github.com/ethereum/EIPs/issues/20)
 * [MetaMask](https://metamask.io/privacy.html)
