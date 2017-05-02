@@ -23,7 +23,7 @@ In the use case, the Fiduciary Agent will presumably be a US federally chartered
 
 # Relevant Links
 
-* To learn more about and try hacking with the StonePaper Ethereum smart contract legal signature app we are working with for this rapid prototype project, first, look at this excellent explainer file by StonePaper developer Matthew Rappard:  https://github.com/MassachusettsLegalHackers/BCID/blob/master/StonePaperExplainer.md   
+* **StonePaper**: To learn more about and try hacking with the StonePaper Ethereum smart contract legal signature app we are working with for this rapid prototype project, first, look at this excellent explainer file by StonePaper developer Matthew Rappard:  https://github.com/MassachusettsLegalHackers/BCID/blob/master/StonePaperExplainer.md   
 
 * [Also check out the StonePaper Demo](http://stonepapergaestorage.appspot.com/) (Download [MetaMask](https://metamask.io] and StonePaper should just work)
 
