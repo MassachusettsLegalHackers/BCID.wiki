@@ -13,7 +13,7 @@ See: [https://www.meetup.com/Massachusetts-Legal-Hackers/events/239640448](https
 
 ## App Development
 
-For Starting Point Code, See: 
+For Starting Point Code, See: https://github.com/alexfigtree/CoreID
 
 For Starting Point UI, See: https://raw.githubusercontent.com/alexfigtree/CoreID/master/docs/Updated_mockup_5_27_17.png
 
