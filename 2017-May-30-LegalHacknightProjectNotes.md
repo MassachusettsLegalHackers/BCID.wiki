@@ -9,3 +9,28 @@ Tonight we will hack in the Mandalay Conference Room located on the 4th floor of
 
 See: [https://www.meetup.com/Massachusetts-Legal-Hackers/events/239640448](https://www.meetup.com/Massachusetts-Legal-Hackers/events/239640448)
 
+# Tasks: 
+
+## App Development
+
+For Starting Point Code, See: 
+
+For Starting Point UI, See: https://raw.githubusercontent.com/alexfigtree/CoreID/master/docs/Updated_mockup_5_27_17.png
+
+## Swim-Lane Diagramming
+
+See: https://github.com/mitmedialab/CoreID/blob/master/diagrams
+
+## Fact Pattern 
+
+* TBD
+
+## Authenticating Evidence
+
+**Laying the Foundation for Admissibility of Digital Signature Evidence**
+
+* Guide to the Applicable Rules of Evidence: [http://www.mass.gov/courts/case-legal-res/guidelines/mass-guide-to-evidence](http://www.mass.gov/courts/case-legal-res/guidelines/mass-guide-to-evidence)
+
+* Recent Supplement: [http://www.mass.gov/courts/case-legal-res/guidelines/mass-guide-to-evidence/supplement.html](http://www.mass.gov/courts/case-legal-res/guidelines/mass-guide-to-evidence/supplement.html)
+
+
