@@ -7,5 +7,5 @@ Tonight we will hack in the Mandalay Conference Room located on the 4th floor of
 
 ## Background
 
-See: 
+See: [https://www.meetup.com/Massachusetts-Legal-Hackers/events/239640448](https://www.meetup.com/Massachusetts-Legal-Hackers/events/239640448)
 
