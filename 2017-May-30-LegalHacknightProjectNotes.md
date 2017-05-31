@@ -23,7 +23,42 @@ See: https://github.com/mitmedialab/CoreID/blob/master/diagrams
 
 ## Fact Pattern 
 
-* TBD
+### Parties, Roles, Functions and Flows
+
+#### Alice, Seller
+* Charlie is Alice's Lawyer
+* Barbara is Expert for Alice
+
+#### Bob, Buyer
+* Eric is Bob's lawyer
+* Denise is Expert for Bob
+
+#### Janice, the Judge
+
+
+
+### Sequence
+
+* Alice lists car on a want ads system
+* Bob agrees to buy car on the system
+* Alice and Bob sign bill of sale
+* Alice pays money to Bob
+* Bob delivers car to Alice
+* Alice takes the car and it stops working on way home
+* Alice sues Bob under Lemon Law
+
+### $25k Dispute
+* Bob pays $15k in cash to Alice
+* Following day Bob is supposed to transfer other $10k
+* Bob does not transfer the Money.
+
+-----
+### Questions:
+
+* How is the signature evidence created and 
+
+* What 
+
 
 ## Authenticating Evidence
 
